@@ -18,10 +18,18 @@ KT 플라자의 매장 재고 업무를 대상으로, 직원이 별도의 관리
 
 ## 시연 영상
 
-| 재고관리·발주 Agent 시연 | KT 홍보영상 |
-| --- | --- |
-| [![KT 플라자 재고관리·발주 Agent](https://i.ytimg.com/vi/d7HrRj6if7w/hqdefault.jpg)](https://www.youtube.com/watch?v=d7HrRj6if7w) | [![AI 제작 KT 홍보영상](https://i.ytimg.com/vi/OEVXbJmj_lY/hqdefault.jpg)](https://www.youtube.com/watch?v=OEVXbJmj_lY) |
-| [영상 보기](https://www.youtube.com/watch?v=d7HrRj6if7w) | [영상 보기](https://www.youtube.com/watch?v=OEVXbJmj_lY) |
+| 재고관리·발주 Agent 시연 |
+| --- |
+| [![KT 플라자 재고관리·발주 Agent](https://i.ytimg.com/vi/d7HrRj6if7w/hqdefault.jpg)](https://www.youtube.com/watch?v=d7HrRj6if7w) |
+| [영상 보기](https://www.youtube.com/watch?v=d7HrRj6if7w) |
+
+## 발표자료 및 워크플로우 상세
+
+- [📄 최종 발표자료 · 워크플로우 상세 · 후기 PDF 보기](./KT_Agent_Presentation.pdf)
+
+| OCR 기반 제품 인식 및 재고 등록 | Human-in-the-loop 조건부 발주 승인 |
+| :---: | :---: |
+| <img width="420" alt="OCR" src="https://github.com/user-attachments/assets/2b217407-5126-453a-a972-f4d01f48b9ed" /> | <img width="420" alt="HITL" src="https://github.com/user-attachments/assets/9c5bafe3-ea13-488d-a78b-b1577eb86cd7" /> |
 
 ## 문제 정의
 
@@ -64,6 +72,9 @@ flowchart LR
 
 ### 3. 실행 로그 역추적을 통한 핵심 데이터 손실 오류 해결 (Troubleshooting)
 - 개발 막바지 발생한 이미지 바이너리 변형 버그의 근본 원인을 노드 실행 로그 대조를 통해 규명하고, 팀원과 아이디어를 결합해 데이터 손실 없이 적재를 완료했습니다. *(상세 내용 하단 참고)*
+
+### 4. 경진대회 발표용 AI 멀티모달 홍보영상 기획·제작
+- 생성형 AI 영상·음성 툴과 영상 편집 툴을 활용해 프로젝트의 문제 의식과 해결 과정을 직관적으로 전달하는 최종 발표용 홍보영상을 직접 제작하여, 팀의 발표 완성도를 높이는 데 기여했습니다.
 
 ---
 
@@ -113,3 +124,11 @@ Slack 입력부터 재고 DB 갱신, 안전재고 감지, 조건부 발주 승�
 2. 실무 자동화는 단순히 데이터를 연결하는 데 그치지 않고, 예외 상황 차단과 사람의 개입(Human-in-the-loop) 지점을 설계할 때 비로소 현장에서 신뢰받고 쓰일 수 있다는 점을 깨달았습니다.
 
 > 발표자료의 시간·비용 절감 수치는 실제 도입 결과가 아닌 프로젝트 가정에 따른 기대효과이므로 본 문서의 성과에서는 제외했습니다.
+
+
+---
+
+## 기타 아카데미 활동 (AI 멀티모달 활용)
+
+- [🎬 AI 제작 KT 브랜드 홍보영상 (직접 기획·제작)](https://www.youtube.com/watch?v=OEVXbJmj_lY) 
+  동일 아카데미 과정 중 별도로 진행된 '생성형 AI 활용 자유주제 영상 제작' 미션에서, 생성형 AI 툴과 영상 편집 툴을 활용해 직접 기획·제작한 브랜드 홍보영상입니다.
