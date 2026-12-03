@@ -137,5 +137,5 @@ Slack 입력부터 재고 DB 갱신, 안전재고 감지, 조건부 발주 승�
 
 ## 기타 아카데미 활동
 
-- [🎬 AI 제작 KT 브랜드 홍보영상 (직접 기획·제작)](https://www.youtube.com/watch?v=OEVXbJmj_lY) 
+- [🎬 AI 제작 KT 브랜드 홍보영상 (직접 기획·제작)](https://www.youtube.com/watch?v=OEVXbJmj_lY) <br>
   동일 아카데미 과정 중 별도로 진행된 '생성형 AI 활용 자유주제 영상 제작' 미션에서, 생성형 AI 툴과 영상 편집 툴을 활용해 직접 기획·제작한 브랜드 홍보영상입니다.
