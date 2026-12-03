@@ -119,7 +119,7 @@ AI 답변에 의존하는 코드 수정을 멈추고, 팀원과 함께 워크플
 - **Data**: Google Sheets / Google Drive
 - **Data Processing**: JavaScript
 
-## 결과와 배운 점
+## 결과 및 배운 점
 
 Slack 입력부터 재고 DB 갱신, 안전재고 감지, 조건부 발주 승인까지 이어지는 전체 업무 흐름을 성공적으로 구현 및 시연해 최종 경연대회에서 최우수상을 수상했습니다.
 
